@@ -1,0 +1,25 @@
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  z-index: 800;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: calc(100% - 32px);
+  width: max-content;
+  padding: 12px 12px 12px 18px;
+  background: var(--color-text-primary);
+  color: var(--color-white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-modal);
+  font-size: 13.5px;
+}
+
+.toast button {
+  background: transparent;
+  color: #b7a8ff;
+  font-weight: 700;
+  padding: 4px 8px;
+}

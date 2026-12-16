@@ -1,0 +1,672 @@
+{
+    "callSessions": [
+        {
+            "_id": "cs9",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "Acme Corp",
+            "description": "Follow-up",
+            "started_at": "2026-12-09T21:21:36.695Z",
+            "ended_at": "2026-12-09T22:22:06.695Z",
+            "total_duration_seconds": 3630,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": false,
+            "save_transcript": false,
+            "transcript": null,
+            "transcript_final": false,
+            "transcript_updated_at": "2026-12-09T22:22:06.695Z",
+            "ai_interactions": 6,
+            "call_framework_id": "cf3",
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-12-09T21:21:36.695Z",
+            "updatedAt": "2026-12-09T22:22:06.695Z"
+        },
+        {
+            "_id": "cs6",
+            "user_id": "u2",
+            "status": "force_ended",
+            "client": "InnovateTech",
+            "description": "Onboarding",
+            "started_at": "2026-12-08T03:40:22.233Z",
+            "ended_at": "2026-12-08T04:18:20.233Z",
+            "total_duration_seconds": 2278,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": true,
+            "save_transcript": false,
+            "transcript": null,
+            "transcript_final": true,
+            "transcript_updated_at": "2026-12-08T04:18:20.233Z",
+            "ai_interactions": 10,
+            "call_framework_id": null,
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-12-08T03:40:22.233Z",
+            "updatedAt": "2026-12-08T04:18:20.233Z"
+        },
+        {
+            "_id": "cs17",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "BigCorp",
+            "description": "Quarterly review",
+            "started_at": "2026-12-07T01:50:27.824Z",
+            "ended_at": "2026-12-07T02:38:22.824Z",
+            "total_duration_seconds": 2875,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": true,
+            "save_transcript": true,
+            "transcript": null,
+            "transcript_final": false,
+            "transcript_updated_at": null,
+            "ai_interactions": 19,
+            "call_framework_id": null,
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-12-07T01:50:27.824Z",
+            "updatedAt": "2026-12-07T02:38:22.824Z"
+        },
+        {
+            "_id": "cs7",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "StartupXYZ",
+            "description": "Onboarding",
+            "started_at": "2026-12-06T19:30:17.890Z",
+            "ended_at": "2026-12-06T19:42:44.890Z",
+            "total_duration_seconds": 747,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": true,
+            "save_transcript": true,
+            "transcript": null,
+            "transcript_final": false,
+            "transcript_updated_at": "2026-12-06T19:42:44.890Z",
+            "ai_interactions": 14,
+            "call_framework_id": "cf3",
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-12-06T19:30:17.890Z",
+            "updatedAt": "2026-12-06T19:42:44.890Z"
+        },
+        {
+            "_id": "cs2",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "Enterprise Inc",
+            "description": "Product demo",
+            "started_at": "2026-12-06T03:51:40.750Z",
+            "ended_at": "2026-12-06T04:38:33.750Z",
+            "total_duration_seconds": 2813,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": false,
+            "save_transcript": false,
+            "transcript": null,
+            "transcript_final": false,
+            "transcript_updated_at": null,
+            "ai_interactions": 16,
+            "call_framework_id": "cf2",
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-12-06T03:51:40.750Z",
+            "updatedAt": "2026-12-06T04:38:33.750Z"
+        },
+        {
+            "_id": "cs5",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "CloudCo",
+            "description": "Quarterly review",
+            "started_at": "2026-12-05T23:16:33.317Z",
+            "ended_at": "2026-12-06T00:12:41.317Z",
+            "total_duration_seconds": 3368,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": true,
+            "save_transcript": false,
+            "transcript": null,
+            "transcript_final": true,
+            "transcript_updated_at": null,
+            "ai_interactions": 9,
+            "call_framework_id": null,
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-12-05T23:16:33.317Z",
+            "updatedAt": "2026-12-06T00:12:41.317Z"
+        },
+        {
+            "_id": "cs10",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "Acme Corp",
+            "description": "Follow-up",
+            "started_at": "2026-11-22T05:53:55.580Z",
+            "ended_at": "2026-11-22T06:06:56.580Z",
+            "total_duration_seconds": 781,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": false,
+            "save_transcript": true,
+            "transcript": null,
+            "transcript_final": true,
+            "transcript_updated_at": "2026-11-22T06:06:56.580Z",
+            "ai_interactions": 19,
+            "call_framework_id": null,
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-11-22T05:53:55.580Z",
+            "updatedAt": "2026-11-22T06:06:56.580Z"
+        },
+        {
+            "_id": "cs14",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "Enterprise Inc",
+            "description": "Discovery call",
+            "started_at": "2026-11-21T19:54:06.824Z",
+            "ended_at": "2026-11-21T20:03:42.824Z",
+            "total_duration_seconds": 576,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": true,
+            "save_transcript": true,
+            "transcript": null,
+            "transcript_final": true,
+            "transcript_updated_at": null,
+            "ai_interactions": 0,
+            "call_framework_id": "cf2",
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-11-21T19:54:06.824Z",
+            "updatedAt": "2026-11-21T20:03:42.824Z"
+        },
+        {
+            "_id": "cs4",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "Acme Corp",
+            "description": "Onboarding",
+            "started_at": "2026-11-20T01:34:53.264Z",
+            "ended_at": "2026-11-20T02:02:54.264Z",
+            "total_duration_seconds": 1681,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": true,
+            "save_transcript": false,
+            "transcript": null,
+            "transcript_final": true,
+            "transcript_updated_at": "2026-11-20T02:02:54.264Z",
+            "ai_interactions": 1,
+            "call_framework_id": null,
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-11-20T01:34:53.264Z",
+            "updatedAt": "2026-11-20T02:02:54.264Z"
+        },
+        {
+            "_id": "cs12",
+            "user_id": "u2",
+            "status": "force_ended",
+            "client": "Enterprise Inc",
+            "description": "Quarterly review",
+            "started_at": "2026-11-13T12:03:07.579Z",
+            "ended_at": "2026-11-13T12:15:50.579Z",
+            "total_duration_seconds": 763,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": false,
+            "save_transcript": true,
+            "transcript": null,
+            "transcript_final": false,
+            "transcript_updated_at": null,
+            "ai_interactions": 10,
+            "call_framework_id": null,
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-11-13T12:03:07.579Z",
+            "updatedAt": "2026-11-13T12:15:50.579Z"
+        },
+        {
+            "_id": "cs11",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "StartupXYZ",
+            "description": "Contract negotiation",
+            "started_at": "2026-11-11T08:58:52.465Z",
+            "ended_at": "2026-11-11T09:54:26.465Z",
+            "total_duration_seconds": 3334,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": true,
+            "save_transcript": false,
+            "transcript": null,
+            "transcript_final": true,
+            "transcript_updated_at": null,
+            "ai_interactions": 10,
+            "call_framework_id": "cf3",
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-11-11T08:58:52.465Z",
+            "updatedAt": "2026-11-11T09:54:26.465Z"
+        },
+        {
+            "_id": "cs15",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "InnovateTech",
+            "description": "Discovery call",
+            "started_at": "2026-10-31T19:33:59.806Z",
+            "ended_at": "2026-10-31T19:51:04.806Z",
+            "total_duration_seconds": 1025,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": true,
+            "save_transcript": true,
+            "transcript": null,
+            "transcript_final": true,
+            "transcript_updated_at": "2026-10-31T19:51:04.806Z",
+            "ai_interactions": 0,
+            "call_framework_id": "cf4",
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-10-31T19:33:59.806Z",
+            "updatedAt": "2026-10-31T19:51:04.806Z"
+        },
+        {
+            "_id": "cs3",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "Acme Corp",
+            "description": "Onboarding",
+            "started_at": "2026-10-28T23:58:47.990Z",
+            "ended_at": "2026-10-29T00:43:44.990Z",
+            "total_duration_seconds": 2697,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": false,
+            "save_transcript": true,
+            "transcript": null,
+            "transcript_final": false,
+            "transcript_updated_at": "2026-10-29T00:43:44.990Z",
+            "ai_interactions": 16,
+            "call_framework_id": "cf3",
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-10-28T23:58:47.990Z",
+            "updatedAt": "2026-10-29T00:43:44.990Z"
+        },
+        {
+            "_id": "cs13",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "DataDriven",
+            "description": "Support call",
+            "started_at": "2026-10-27T03:14:06.295Z",
+            "ended_at": "2026-10-27T03:30:47.295Z",
+            "total_duration_seconds": 1001,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": false,
+            "save_transcript": true,
+            "transcript": null,
+            "transcript_final": false,
+            "transcript_updated_at": null,
+            "ai_interactions": 13,
+            "call_framework_id": "cf3",
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-10-27T03:14:06.295Z",
+            "updatedAt": "2026-10-27T03:30:47.295Z"
+        },
+        {
+            "_id": "cs20",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "StartupXYZ",
+            "description": "Discovery call",
+            "started_at": "2026-10-26T05:07:59.645Z",
+            "ended_at": "2026-10-26T05:54:15.645Z",
+            "total_duration_seconds": 2776,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": true,
+            "save_transcript": true,
+            "transcript": null,
+            "transcript_final": false,
+            "transcript_updated_at": "2026-10-26T05:54:15.645Z",
+            "ai_interactions": 16,
+            "call_framework_id": "cf3",
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-10-26T05:07:59.645Z",
+            "updatedAt": "2026-10-26T05:54:15.645Z"
+        },
+        {
+            "_id": "cs1",
+            "user_id": "u2",
+            "status": "force_ended",
+            "client": "DataDriven",
+            "description": "Product demo",
+            "started_at": "2026-10-25T19:00:41.611Z",
+            "ended_at": "2026-10-25T19:18:36.611Z",
+            "total_duration_seconds": 1075,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": false,
+            "save_transcript": true,
+            "transcript": null,
+            "transcript_final": false,
+            "transcript_updated_at": null,
+            "ai_interactions": 1,
+            "call_framework_id": "cf1",
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-10-25T19:00:41.611Z",
+            "updatedAt": "2026-10-25T19:18:36.611Z"
+        },
+        {
+            "_id": "cs8",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "Enterprise Inc",
+            "description": "Quarterly review",
+            "started_at": "2026-10-25T09:46:43.615Z",
+            "ended_at": "2026-10-25T10:33:17.615Z",
+            "total_duration_seconds": 2794,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": true,
+            "save_transcript": true,
+            "transcript": null,
+            "transcript_final": true,
+            "transcript_updated_at": null,
+            "ai_interactions": 13,
+            "call_framework_id": null,
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-10-25T09:46:43.615Z",
+            "updatedAt": "2026-10-25T10:33:17.615Z"
+        },
+        {
+            "_id": "cs16",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "DataDriven",
+            "description": "Quarterly review",
+            "started_at": "2026-10-24T22:26:13.218Z",
+            "ended_at": "2026-10-24T22:31:51.218Z",
+            "total_duration_seconds": 338,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": true,
+            "save_transcript": false,
+            "transcript": null,
+            "transcript_final": false,
+            "transcript_updated_at": null,
+            "ai_interactions": 8,
+            "call_framework_id": null,
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-10-24T22:26:13.218Z",
+            "updatedAt": "2026-10-24T22:31:51.218Z"
+        },
+        {
+            "_id": "cs19",
+            "user_id": "u2",
+            "status": "force_ended",
+            "client": "Acme Corp",
+            "description": "Product demo",
+            "started_at": "2026-10-22T05:39:24.453Z",
+            "ended_at": "2026-10-22T06:20:54.453Z",
+            "total_duration_seconds": 2490,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": false,
+            "save_transcript": true,
+            "transcript": null,
+            "transcript_final": false,
+            "transcript_updated_at": "2026-10-22T06:20:54.453Z",
+            "ai_interactions": 5,
+            "call_framework_id": "cf4",
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-10-22T05:39:24.453Z",
+            "updatedAt": "2026-10-22T06:20:54.453Z"
+        },
+        {
+            "_id": "cs18",
+            "user_id": "u2",
+            "status": "ended",
+            "client": "Acme Corp",
+            "description": "Support call",
+            "started_at": "2026-10-14T07:33:54.056Z",
+            "ended_at": "2026-10-14T08:22:50.056Z",
+            "total_duration_seconds": 2936,
+            "language": [
+                "en"
+            ],
+            "auto_gen_ai_response": false,
+            "save_transcript": true,
+            "transcript": null,
+            "transcript_final": true,
+            "transcript_updated_at": null,
+            "ai_interactions": 16,
+            "call_framework_id": "cf1",
+            "participants": [
+                {
+                    "name": "Shane Holland",
+                    "isUser": true
+                },
+                {
+                    "name": "Client",
+                    "isUser": false
+                }
+            ],
+            "ended_reason": "user_ended",
+            "createdAt": "2026-10-14T07:33:54.056Z",
+            "updatedAt": "2026-10-14T08:22:50.056Z"
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "limit": 20,
+        "totalCount": 20,
+        "totalPages": 1,
+        "hasNextPage": false,
+        "hasPrevPage": false
+    }
+}
